@@ -2,8 +2,8 @@ Open the website, do the following inputs and check the predicted results.
 
 | Input                                | Result                          |
 |--------------------------------------|---------------------------------|
-| -/-                                  | map is focused on Leipzig       |
-| -/-                                  | music plays                     |
+| ---                                  | map is focused on Leipzig       |
+| ---                                  | music plays                     |
 | drag mouse                           | map moves with mouse            |
 | input city in text box + press enter | map focuses on the city         |
 | click 'GO'                           | game starts and pacman shows up |
