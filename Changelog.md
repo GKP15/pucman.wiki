@@ -2,6 +2,7 @@ Sprint 1 (14.04. - 20.04)
 + added HUD
 + pacman sprite + animation
 + disable map actions while playing
+
 Sprint 2 (21.04. - 27.04)
 + scroll and drag map before playing
 + pacman movement
