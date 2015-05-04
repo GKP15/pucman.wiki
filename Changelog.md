@@ -9,7 +9,10 @@ Sprint 2 (21.04. - 27.04)
 + added sound
 + added address input field
 + added geocoder
+
 Sprint 3 (28.04. - 04.05)
 + ...
+
 Sprint 4 (05.05. - 11.05)
+
 Sprint 5 (12.05. - 18.05)
